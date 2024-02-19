@@ -1,0 +1,1 @@
+Reflect on the strengths and weaknesses(relate to the ethics lecture)
