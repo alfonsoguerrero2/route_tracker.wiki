@@ -1,0 +1,1 @@
+Here you can find the initial planning and design documents from Sprint 1
