@@ -1,1 +1,5 @@
-brief
+### Meeting Minutes
+
+Here you can find links to all of our meeting minutes over the entire project.
+
+[Week 1 Minutes](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/Minutes-%E2%80%90-Week-1)
