@@ -12,7 +12,7 @@
 **Minutes:** Charlotte  
 
 
-### AGENDA
+### 1. Agenda
 1.	Recording attendance and apologies
 2.	Discuss our Belbin analysis 
 3.	Create and add everyone to the GitHub
