@@ -1,10 +1,15 @@
 From the Belbin analysis, the roles identified for each team member are: 
 
 Alfonso - Shaper
+
 Catherine - Company Worker and Completer/Finisher
+
 Charlotte - Completer/Finisher
+
 Bogdan - Plant and Monitor/Evaluator
+
 Josh - Company Worker and Team Worker
+
 Joseph - Resource Investigator and Completer/Finisher
 
 This means we occupy seven out of nine of the possible roles, leaving no one holding the titles of Chair and Specialist.
