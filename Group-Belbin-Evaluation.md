@@ -1,4 +1,5 @@
 From the Belbin analysis, the roles identified for each team member are: 
+
 Alfonso - Shaper
 Catherine - Company Worker and Completer/Finisher
 Charlotte - Completer/Finisher
