@@ -1,7 +1,9 @@
+# Minutes of Group Meeting 2
+
 **Date:** 22/02/2024  
 **Start Time:** 13:00  
-**End Time:** 17:00  
-**Location: **Laidlaw library group booth 13  
+**End Time:** 14:30   
+**Location:** Laidlaw library group booth 13  
 
 **Present:** Catherine, Alfonso, Bogdan, Josh, Joseph and Charlotte   
 **Absent with apologies:** none  
@@ -75,20 +77,23 @@ N/A
 
 | Date | Action | Who | When | Status|
 |------|--------|-----|------|-------|
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
+|22/02/2024 | Get the UI design to look like the prototypes| Josh| Next meeting| |
+|22/02/2024 |Research payment API | Bogdan| Next meeting| |
+|22/02/2024 | Desgin a Logo| Bogdan| Next meeting| |
+|22/02/2024 | Research ways to collect GPS data | Alfonso| Next meeting| |
+|22/02/2024 | Implement friends| Joseph| Next meeting| |
+|22/02/2024 | Implement log in and sign up| Josh| Next meeting| |
+|22/02/2024 | Implement subscriptions | Bogdan| Next meeting| |
+|22/02/2024 | Research other related apps further| Catherine| Next meeting| |
+|22/02/2024 | Use case, activity and deployment diagrams, and user stories| Charlotte | Next meeting| |
+|22/02/2024 | Upload design documents to Git wiki| Charlotte | Next meeting| |
 
 ### 7. Any Other Business (AOB) 
 
 
 ### 8. Date and Time of Next Meeting
 
-**Date:** 28/02/2024
-**Time:** 11:30
-**Location:** Booth 12 Laidlaw
+**Date:** 28/02/2024  
+**Time:** 11:30  
+**Location:** Booth 12 Laidlaw  
 
