@@ -41,10 +41,12 @@ UI Designs Prototypes Thoughts:
 SQUIRO investigation – AllTrails is a good app to look at. Look at different membership options. What does each tier have? E.g. limit how many times you can post, or limit number of friends. Need to look further into accessibility 
 
 ### 3. Review of Actions from Previous Meetings
+ 
 
 | Date | Action | Who | When | Status|
 |------|--------|-----|------|-------|
 | 15/02/2024  |  Research ways to collect GPS data | Alfonso  |Next Meeting| Not finished  | 
+| 15/02/2024  |  set up a basic structure for the main pages | Alfonso  |Next Meeting| Done | 
 |15/02/2024 | Set up initial database and flask| Bogdan| Next Meeting| Done|
 | 15/02/2024| Design the UI| Charlotte| Next Meeting| Done|
 | 15/02/2024| Methodology| Charlotte| Next Meeting| Done|
@@ -81,6 +83,8 @@ N/A
 |22/02/2024 |Research payment API | Bogdan| Next meeting| |
 |22/02/2024 | Desgin a Logo| Bogdan| Next meeting| |
 |22/02/2024 | Research ways to collect GPS data | Alfonso| Next meeting| |
+|22/02/2024 | implement home page with gps | Alfonso| Next meeting| |
+|22/02/2024 | implement side bar | Alfonso| Next meeting| |
 |22/02/2024 | Implement friends| Joseph| Next meeting| |
 |22/02/2024 | Implement log in and sign up| Josh| Next meeting| |
 |22/02/2024 | Implement subscriptions | Bogdan| Next meeting| |
