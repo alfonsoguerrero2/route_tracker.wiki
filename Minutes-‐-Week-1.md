@@ -47,6 +47,7 @@ The webpage will work on both desktop and mobile
 | Date | Action | Who | When | Status|
 |------|--------|-----|------|-------|
 | 15/02/2024  |  Research ways to collect GPS data | Alfonso  |Next Meeting   | 
+| 15/02/2024  |  set up a basic structure for the main pages| Alfonso  |Next Meeting   | 
 |15/02/2024 | Set up initial database and flask| Bogdan| Next Meeting| |
 | 15/02/2024| Design the UI| Charlotte| Next Meeting| |
 | 15/02/2024| Methodology| Charlotte| Next Meeting| |
