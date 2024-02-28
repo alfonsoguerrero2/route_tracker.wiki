@@ -24,7 +24,7 @@
 ### 2. Review of Minutes of Last Meeting
 
 UI Designs Prototypes Thoughts:
-* When to charge people the subscription? Right after log in? its going to be free with minimal features, until a membership is chosen which then unlocks * full membership. When you log in for the first time, you need to select a membership or skip for now. 
+* When to charge people the subscription? Right after log in? its going to be free with minimal features, until a membership is chosen which then unlocks full membership. When you log in for the first time, you need to select a membership or skip for now. 
 * We like Joesph’s membership page box’s best, with Charlottes membership page.
 * What info to store when they sign up?
    * Email
