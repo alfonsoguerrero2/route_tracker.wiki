@@ -5,3 +5,4 @@ Here you can find the initial planning and design documents from Sprint 1:
 * User Stories
 * Activity Diagram
 * Deployment Diagram
+* [SQIRO Investigation](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/SQIRO-Investigation)
