@@ -21,6 +21,8 @@ Overall Findings:
 Pricing: Free
 Example screen:
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/2bf61c07-d3f4-44b1-873e-6f1aa2b29d2d)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/2506d620-5330-4649-ad40-58295f7407ac)
+
 
  
 - Large numbers, bold font 
@@ -31,9 +33,14 @@ Example screen:
 ## Strava
 Pricing: £8.99 p/m or £54.99 annually 
 Example:
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/c8e0d0db-7bf9-4623-a82c-5baebb9545e7)
+
 
 - Navigation bar at the bottom (could have upload route in the middle as that's the most frequent action users will do, other sections: home, my routes, community/friends, account)
 - Could have map and most recently uploaded route mapped with a friend's on the homepage
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/6faee46f-64d7-4139-9bce-b6d63201f9eb)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/7ba1bcd0-5b50-42e4-a895-8763a7fb75cf)
+
 - Has a dark mode
  
 Reviews:
@@ -46,6 +53,8 @@ Someone expressed that they would like the privacy policy to be clear and have t
 ## Map my Run by Under Armour
 Pricing: £5.99 p/m or £27.99 per year
 Example:
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/ade95c17-03f0-41f1-8329-55047d458971)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/c913e632-f18e-44c6-bef2-336de792fe2b)
 	
 
 - Shows the most popular routes + allows people to plan their routes around this/as the same one
@@ -66,6 +75,7 @@ Reviews:
 ## Asics Runkeeper
 Pricing: £7.99 p/m, £29.99 per year
 Example: 
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/1c7485e0-d971-4ed7-84c1-ec38b3837fdb)
 
 
 - Can join challenges in groups and see other people's progress
@@ -80,12 +90,17 @@ Reviews:
 ## AllTrails
 Pricing: Free but £35.99 per year for pro version
 Example screen:
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/474586e4-c7a7-4e46-a4b8-c45eed3d9c56)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/5a53fb7d-70c5-41ed-a365-b97836e59030)
  	
 
 - Can look at routes uploaded by others
 - Can filter route by things like length, if there’s an attraction on the route, elevation gain and rating
 - The shared routes layout is simple and easy to understand
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/427ea259-384d-4833-a2ac-be9b26b1443e)
+
 - Instead of just the route being shown in the small preview, we could add some photos in too (combines with curated trails view)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/80fac68c-6383-434f-bf67-ab1076e71fdd)
 
 
 Pro/+ version features:
