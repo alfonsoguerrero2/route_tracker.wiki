@@ -1,6 +1,6 @@
 Welcome to the team-project-team-34 wiki! Please use the sidebar or the links below to access relevant information about our project:
 
-* [Team Belbin Evaluation Analysis](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/Belbin-evaluations)  
+* [Team Belbin Evaluation Analysis][(https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/Group-Belbin-Evaluation)]
 
 * [All Meeting Minutes](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/Minutes)  
 
