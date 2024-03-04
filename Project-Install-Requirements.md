@@ -23,9 +23,15 @@ install each one using the command 'pip install x' where x is the name of the li
 To Install STRIPE we need to navigate to the flask environment folder.
 First we need to install Scoop which will enable us to download the Stripe Library, 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/123946461/7c078505-db2d-4ef3-a774-474083d288ed),
+text version(ctrl+c):
+set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
+
+
 after this is working we can then Install Stripe using 
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/123946461/498f1d15-8663-4d43-b373-53606f526cf9)
+text version(ctrl+c):
 
 when that is installed correctly, we have to login to our stripe session, using the command `stripe login` using the username `bogdanmichon14@gmail.com`
 and password 'SoftwareProject'.
