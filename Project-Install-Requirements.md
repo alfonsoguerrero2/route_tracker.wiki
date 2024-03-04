@@ -33,7 +33,12 @@ Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
 after this is working we can then Install Stripe using 
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/123946461/498f1d15-8663-4d43-b373-53606f526cf9)
+
 text version(ctrl+c):
+
+scoop bucket add stripe https://github.com/stripe/scoop-stripe-cli.git
+
+scoop install stripe
 
 when that is installed correctly, we have to login to our stripe session, using the command `stripe login` using the username `bogdanmichon14@gmail.com`
 and password 'SoftwareProject'.
