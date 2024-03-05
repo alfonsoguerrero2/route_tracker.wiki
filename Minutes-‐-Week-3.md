@@ -54,7 +54,7 @@ N/A
 
 | Date | Action | Who | When | Status|
 |------|--------|-----|------|-------|
-22/02/2024 | Prepare for Sprint 1 Evaluation | Team | Next meeting
+22/02/2024 | Prepare for Sprint 1 Evaluation | Team | Next meeting|
 
 ### 7. Any Other Business (AOB) 
 
