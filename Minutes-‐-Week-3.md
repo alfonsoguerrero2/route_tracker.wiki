@@ -21,7 +21,7 @@
 
 ### 2. Review of Minutes of Last Meeting
 
-* Accomplish the functionality of the user view, we have to create another view for an admin figure where they can view user data.
+* Accomplished the functionality of the user view, we have to create another view for an admin figure where they can view user data.
 * The users can successfully sign up with their data being saved in the database
 
 * We have decided that for our Payment API we will use STRIPE as its straightforward to implement within the flask environment, we have setup private and public keys as well as made the subscription products on the Stripe site, what we need now is to implement the checkout view on the site
