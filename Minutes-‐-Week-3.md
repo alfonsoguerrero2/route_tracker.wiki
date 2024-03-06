@@ -41,5 +41,5 @@ N/A
 ### 6. Date and Time of Next Meeting
 
 **Date:** 7/03/2024  
-**Time:** 11:00  
+**Time:** 13:00  
 **Location:** Booth 12 Laidlaw  
