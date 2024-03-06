@@ -12,7 +12,7 @@
 ### 1. Agenda
 1.	Recording attendance and apologies
 2.	Review minutes of last meeting
-3.      Review Sprint One Outcomes
+3.	Review sprint one outcomes
 4.	Actions arising
 5.	Any Other Business
 6.	Date and Time of Next Meeting
