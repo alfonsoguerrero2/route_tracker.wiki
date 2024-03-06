@@ -19,12 +19,6 @@
 5.	Date and Time of Next Meeting
 
 ### 2. Discussion of Progress
-We have completed Sprint 1, with the most Important with the setup of the Github, making sure every member is part of the Git and are able to contribute to the development. This was alongside the setup of minute pages on the wiki where we record our meetings. The Major aspect of Sprint 1 was designing the User Interface alongside Investigating how the systems should work and Interact with one another.
-
-Furthermore we have established that these two should be a priority for the whole group in the following Sprint
-
-* **More Frequent Commits to Dev** - This is to make sure everyone work interacts more often with one another and does not spiral into two separate versions
-* **More Frequent Use of Issues** - Any problems or further actions that would need to be addressed as a group would need to be recorder, and its advised for the team members to discuss solutions underneath the issues
 
 ### 3. Risks and Issues
 N/A
