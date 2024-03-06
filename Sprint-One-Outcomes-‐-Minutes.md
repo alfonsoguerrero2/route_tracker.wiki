@@ -1,5 +1,3 @@
-# Minutes of Group Meeting 3
-
 **Date:** 28/02/2024  
 **Start Time:** 11:30  
 **End Time:** 12:30   
