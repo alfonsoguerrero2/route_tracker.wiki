@@ -14,9 +14,10 @@
 ### 1. Agenda
 1.	Recording attendance and apologies
 2.	Review minutes of last meeting
-3.	Actions arising
-4.	Any Other Business
-5.	Date and Time of Next Meeting
+3.      Review Sprint One Outcomes
+4.	Actions arising
+5.	Any Other Business
+6.	Date and Time of Next Meeting
 
 
 ### 2. Review of Minutes of Last Meeting
@@ -27,7 +28,6 @@
 * We have decided that for our Payment API we will use STRIPE as its straightforward to implement within the flask environment, we have setup private and public keys as well as made the subscription products on the Stripe site, what we need now is to implement the checkout view on the site
 
 * We have performed a detailed SQUIERO investigation on 5 other applications ( Nike Run,Strava, Map… , Asics Runkeeper, AllTrails ) which helped us decide subscriptions prices and listings for further development.
-
 
 ### 3. Review of Actions from Previous Meetings
  
@@ -46,7 +46,14 @@
 22/02/2024 | Upload design documents to Git wiki | Charlotte | Next meeting | Completed
 
 ### 4. Discussion of Progress
-N/A
+
+We have completed Sprint 1, with the most important with the setup of the Github, making sure every member is part of the Git and are able to contribute to the development. This was alongside the setup of minute pages on the wiki where we record our meetings. The major aspect of Sprint 1 was designing the User Interface alongside investigating how the systems should work and interact with one another.
+
+Furthermore we have established that these two should be a priority for the whole group in the following sprint
+
+* **More Frequent Commits to Dev** - This is to make sure everyone work interacts more often with one another and does not spiral into two separate versions
+* **More Frequent Use of Issues** - Any problems or further actions that would need to be addressed as a group would need to be recorder, and its advised for the team members to discuss solutions underneath the issues
+
 ### 5. Risks and Issues
 N/A
 
