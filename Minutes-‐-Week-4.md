@@ -28,7 +28,7 @@ Need to focus on making tests for our own work
 
 Put update and cancel membership into the profile page.
 
-We like Route Tracker as an app name. 4 people like the bottom right logo and 2 like the bottom left logo. We will go with the majority vote.
+We like Route Tracker as an app name. Looking at [the designs](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/Logo-Designs), 4 people like the bottom right logo and 2 like the bottom left logo. We will go with the majority vote.
 
 
 ### 3. Review of Actions from Previous Meetings
