@@ -45,7 +45,8 @@ and password 'SoftwareProject'.
 
 After the link is correctly setup between, the stripe site and the cmd the last step is to `pip install stripe` in the flask virtual environment
  
-
+## Install gpxpy
+Run 'pip install gpxpy' on the command line to install the library to view routes on the map.
 
 
 
