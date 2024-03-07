@@ -1,5 +1,6 @@
 ## Libraries needed to correctly run flask and the web-server
 
+### Run 'pip install [module]':
 - flask
 - flask-login
 - flask-mail
@@ -10,7 +11,8 @@
 - flask-babel
 - coverage
 - flask-admin
-= flask-email-verificator
+- flask-email-verificator
+- gpxpx
 
 ## Install Instructions
 In your python-virtual-environment create a bin folder, navigate to that folder using cmd or powershell, 
