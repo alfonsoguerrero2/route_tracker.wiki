@@ -12,12 +12,12 @@
 **Minutes:** Charlotte  
 
 AGENDA
-1.   Recording attendance and apologies
-2.   Vote on which logo to use
-3.   Review previous actions 
-4.   Actions arising
-5.   Any Other Business
-6.   Date and Time of Next Meeting
+1.	Recording attendance and apologies
+2.	Vote on which logo to use
+3.	Review previous actions 
+4.	Actions arising
+5.	Any Other Business
+6.	Date and Time of Next Meeting
 
 
 ### 2. Review of Minutes of Last Meetings
