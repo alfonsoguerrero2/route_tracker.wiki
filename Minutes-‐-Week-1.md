@@ -13,7 +13,7 @@
 
 
 ### 1. Agenda
-1.      Recording attendance and apologies
+1.	Recording attendance and apologies
 2.	Discuss our Belbin analysis 
 3.	Create and add everyone to the GitHub
 4.	Decide on methods and languages for the project
