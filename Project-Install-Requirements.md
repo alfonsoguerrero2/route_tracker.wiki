@@ -1,6 +1,6 @@
 ## Libraries needed to correctly run flask and the web-server
 
-### Run 'pip install [module]':
+### Run `pip install [module]`:
 - flask
 - flask-login
 - flask-mail
