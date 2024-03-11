@@ -19,7 +19,6 @@ In your python-virtual-environment create a bin folder, navigate to that folder 
 install each one using the command 'pip install x' where x is the name of the library. 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/123946461/6074a225-ad68-4d7d-9fcf-5b83db57b570)
 
-
 ## Installing Stripe
 
 To Install STRIPE we need to navigate to the flask environment folder.
@@ -46,4 +45,9 @@ when that is installed correctly, we have to login to our stripe session, using 
 and password 'SoftwareProject'.
 
 After the link is correctly setup between, the stripe site and the cmd the last step is to `pip install stripe` in the flask virtual environment
- 
+
+## Making a webhook Listen out for STRIPE
+In a new terminal/PowerShell write this command:
+`stripe listen --forward-to 127.0.0.1:5000/stripe_webhook`
+after this is run a new connection should get established
+
