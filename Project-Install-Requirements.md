@@ -12,7 +12,7 @@
 - coverage
 - flask-admin
 - flask-email-verificator
-- gpxpx
+- gpxpy
 
 ## Install Instructions
 In your python-virtual-environment create a bin folder, navigate to that folder using cmd or powershell, 
