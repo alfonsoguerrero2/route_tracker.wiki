@@ -20,7 +20,7 @@ We assigned three members to create rough sketches of the UI, for both mobile an
 ![Bogdan_4](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/151550138/26464c14-2ea3-48ff-a5ad-4529b066e485)
 
 # Joseph's UI Prototype
-![Joseph_1](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/151550138/5083063b-a73e-4bcc-bbe5-d44f3c66ca95)
-![Joseph_2](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/151550138/342a5ffb-0ac5-408f-a9a1-d53d7d8dcb0c)
-![Joseph_3](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/151550138/1fb986eb-190d-493a-adb2-2e24e41f44ee)
+![Joseph_1](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/blob/main/assets/HomepageAnnotated.PNG)
+![Joseph_2](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/blob/main/assets/friendsannotate.PNG)
+![Joseph_3](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/blob/main/assets/membershipannotated.PNG)
 
