@@ -6,23 +6,24 @@ The tables below correspond to each web page, and they include if the issue will
 
 | Attribute     | Comment       | Fix needed?  | How it will be resolved|
 | ------------- | ------------- | ------------ | ---------------------- |
-| Headers       | Content Cell  | Headers      | Content Cell  |
-| Alternative Text  | Content Cell  | Headers       | Content Cell  |
-| Structure| Content Cell  | Headers      | Content Cell  |
-| Screen Reader Accessibility | Content Cell  | Headers       | Content Cell  |
-| Contrast | Content Cell  | Headers      | Content Cell  |
-| ARIA  | Content Cell  | Headers       | Content Cell  |
+| Headers       | The 'h3' header size is skipped | Yes      | Change 'Our Plans' to size h3 |
+| Alternative Text  | All images have relevant and informative alternative text | No | N/A  |
+| Structure | Well-ordered  | No | N/A |
+| Screen Reader Accessibility | All elements labelled | No | N/A |
+| Contrast | Passed - acceptable ratio  | No      | N/A  |
+| ARIA  | N/A  | N/A | N/A |
+
 
 ### Sign Up
 
 | Attribute     | Comment       | Fix needed?  | How it will be resolved|
 | ------------- | ------------- | ------------ | ---------------------- |
-| Headers       | Content Cell  | Headers      | Content Cell  |
-| Alternative Text  | Content Cell  | Headers       | Content Cell  |
-| Structure| Content Cell  | Headers      | Content Cell  |
-| Screen Reader Accessibility | Content Cell  | Headers       | Content Cell  |
-| Contrast | Content Cell  | Headers      | Content Cell  |
-| ARIA  | Content Cell  | Headers       | Content Cell  |
+| Headers       | Missing 'h1' header size  | Yes | Add a heading on the page which says 'Sign Up'|
+| Alternative Text  | N/A - No images on this page  | N/A | N/A |
+| Structure| Well-structured  | No      | N/A  |
+| Screen Reader Accessibility | Well-labelled form input boxes and buttons | No | N/A |
+| Contrast | Passed - acceptable ratio  | No | N/A  |
+| ARIA  | N/A  | N/A | N/A |
 
 ### Log In
 
