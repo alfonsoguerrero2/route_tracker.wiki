@@ -10,7 +10,7 @@ The tables below correspond to each web page, and they include if the issue will
 | Alternative Text  | All images have relevant and informative alternative text | No | N/A  |
 | Structure | Well-ordered  | No | N/A |
 | Screen Reader Accessibility | All elements labelled | No | N/A |
-| Contrast | Passed - acceptable ratio  | No      | N/A  |
+| Contrast | Passed - Acceptable ratio  | No      | N/A  |
 | ARIA  | N/A  | N/A | N/A |
 
 
@@ -20,32 +20,32 @@ The tables below correspond to each web page, and they include if the issue will
 | ------------- | ------------- | ------------ | ---------------------- |
 | Headers       | Missing 'h1' header size  | Yes | Add a heading on the page which says 'Sign Up'|
 | Alternative Text  | N/A - No images on this page  | N/A | N/A |
-| Structure| Well-structured  | No      | N/A  |
+| Structure | Well-structured  | No      | N/A  |
 | Screen Reader Accessibility | Well-labelled form input boxes and buttons | No | N/A |
-| Contrast | Passed - acceptable ratio  | No | N/A  |
+| Contrast | Passed - Acceptable ratio  | No | N/A  |
 | ARIA  | N/A  | N/A | N/A |
 
 ### Log In
 
 | Attribute     | Comment       | Fix needed?  | How it will be resolved|
 | ------------- | ------------- | ------------ | ---------------------- |
-| Headers       | Content Cell  | Headers      | Content Cell  |
-| Alternative Text  | Content Cell  | Headers       | Content Cell  |
-| Structure| Content Cell  | Headers      | Content Cell  |
-| Screen Reader Accessibility | Content Cell  | Headers       | Content Cell  |
-| Contrast | Content Cell  | Headers      | Content Cell  |
-| ARIA  | Content Cell  | Headers       | Content Cell  |
+| Headers       | Missing 'h1' size  | No - The space where a text header would be is filled with our logo instead | N/A |
+| Alternative Text  | Suspicious alternative text on the logo | Yes | Change the alternative text to 'App Logo' |
+| Structure | Well-structured  | No      | N/A  |
+| Screen Reader Accessibility | Well-labelled form input boxes and buttons | No | N/A |
+| Contrast | Passed - Acceptable ratio  | No | N/A  |
+| ARIA  | Good use of autocomplete to make it easier for the user to enter their information | No | N/A |
 
 ### Add Membership
 
 | Attribute     | Comment       | Fix needed?  | How it will be resolved|
 | ------------- | ------------- | ------------ | ---------------------- |
-| Headers       | Content Cell  | Headers      | Content Cell  |
-| Alternative Text  | Content Cell  | Headers       | Content Cell  |
-| Structure| Content Cell  | Headers      | Content Cell  |
-| Screen Reader Accessibility | Content Cell  | Headers       | Content Cell  |
-| Contrast | Content Cell  | Headers      | Content Cell  |
-| ARIA  | Content Cell  | Headers       | Content Cell  |
+| Headers       | Header size 'h2' is skipped | No - There is no second heading | N/A |
+| Alternative Text  | N/A  | N/A       | N/A  |
+| Structure | Good use of structural elements to separate content | No | N/A |
+| Screen Reader Accessibility | The iframe needs a title  | Yes | Add a title to the sidebar itself and each element on it |
+| Contrast | Passed - Acceptable ratio  | No | N/A  |
+| ARIA  | Iframe not labelled  | Yes | Add titles to sidebar elements  |
 
 ### Home Page
 
