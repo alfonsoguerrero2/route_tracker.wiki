@@ -1,4 +1,4 @@
-To ensure our website is accessible to a wide range of people, we carried out an assessment using the WAVE tool which alerted us to any inaccessible features on our web pages.
+To ensure our website is accessible to a wide range of people, we carried out an assessment using the WAVE tool which alerted us to any inaccessible features on our web pages. This tool looks at 6 main categories which are essential to ensure that websites are meeting the requirements for accessibility.
 
 The tables below correspond to each web page, and they include if the issue will be fixed and how:
 
