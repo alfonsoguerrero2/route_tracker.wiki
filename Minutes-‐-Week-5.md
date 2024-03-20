@@ -24,15 +24,15 @@ AGENDA
 ### 3. Review of Actions from Previous Meetings
 | Date | Action | Who | When | Status|
 |------|--------|-----|------|-------|
-Create a template for the posts without gps data | Alfonso |   | Done
-Add likes to posts | Bogdan and Charlotte |   | In progress
-Make tier descriptions | Catherine |   | In progress
-Continue implementing friends | Joseph |   | Done
-Add comments | Bogdan  and Charlotte |   | In progress
-Owner viewing revenue data | Josh |   | Done
-Do at least 2 tests | Everyone |   | In progress
-Write about the UI designs | Bogdan and Joseph |   | Done
-We also added the functionality for users to post routes
+07/03/2024 |Create a template for the posts without gps data | Alfonso |   | Done
+07/03/2024 | Add likes to posts | Bogdan and Charlotte |   | In progress
+07/03/2024 | Make tier descriptions | Catherine |   | In progress
+07/03/2024 | Continue implementing friends | Joseph |   | Done
+07/03/2024 | Add comments | Bogdan  and Charlotte |   | In progress
+07/03/2024 | Owner viewing revenue data | Josh |   | Done
+07/03/2024 | Do at least 2 tests | Everyone |   | In progress
+07/03/2024 | Write about the UI designs | Bogdan and Joseph |   | Done
+07/03/2024 | We also added the functionality for users to post routes
 
 ### 4. Discussion of Progress
 What should the different memberships actually do?
