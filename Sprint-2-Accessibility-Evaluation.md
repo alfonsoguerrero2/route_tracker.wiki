@@ -3,6 +3,7 @@ To ensure our website is accessible to a wide range of people, we carried out an
 We also looked at additional elements that we may be missing in the code or ways we could enhance the usability for people who have additional needs, such as use of a screen reader.
 
 The tables below correspond to each web page, and they include if the issue will be fixed and how:
+*ARIA stands for Accessible Rich Internet Applications and refers to roles and attributes which make webpages accessible
 
 ### Landing Page
 
