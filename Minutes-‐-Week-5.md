@@ -56,7 +56,6 @@ N/A
 
 | Date | Action | Who | When | Status|
 |------|--------|-----|------|-------|
-
 13/03/2024 | Make a better landing page | Catherine | Next meeting
 13/03/2024 | Make a tutorial | Catherine | Next meeting
 13/03/2024 | CSS error in the maps | Bogdan | Next meeting
