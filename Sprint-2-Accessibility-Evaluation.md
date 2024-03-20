@@ -34,7 +34,7 @@ The tables below correspond to each web page, and they include if the issue will
 | Attribute     | Comment       | Fix needed?  | How it will be resolved|
 | ------------- | ------------- | ------------ | ---------------------- |
 | Headers       | Missing 'h1' size  | No - The space where a text header would be is filled with our logo instead | N/A |
-| Alternative Text  | Suspicious alternative text on the logo | Yes | Change the alternative text to 'App Logo' |
+| Alternative Text  | Suspicious alternative text on the logo | No - The text currently says 'logo' which is descriptive enough | N/A |
 | Structure | Well-structured  | No      | N/A  |
 | Screen Reader Accessibility | Well-labelled form input boxes and buttons | No | N/A |
 | Contrast | Passed - Acceptable ratio  | No | N/A  |
