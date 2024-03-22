@@ -53,14 +53,22 @@ N/A
 
 | Date | Action | Who | When | Status|
 |------|--------|-----|------|-------|
-| | | | | |
-| | | | | |
-| | | | | |
+| 20/03/2024 | Continue in progress tasks | Everyone | 03/04/2024 | |
+| 20/03/2024 | Research different subscription tiers | Catherine | 03/04/2024 | |
+| 20/03/2024 | Create unit tests for the main features | Alfonso | 03/04/2024 | |
+| 20/03/2024 | Do manual testing and put it in the wiki | Everyone | 03/04/2024 | |
+| 20/03/2024 | Do CSS, make it look professional | Catherine | 03/04/2024 | |
+| 20/03/2024 | Implement shared map | Bodgan | 03/04/2024 | |
+| 20/03/2024 | Fix siderbar | Alfonso | 03/04/2024 | |
+| 20/03/2024 | Make sure the site is secure | Charlotte | 03/04/2024 | |
+| 20/03/2024 | Make subscription tiers lock certain features | Josh | 03/04/2024 | |
+| 20/03/2024 | PEP8 | Josh | 03/04/2024 | |
+| 20/03/2024 | Fix the deployment | Joseph | 03/04/2024 | |
 
 ### 7. Any Other Business (AOB) 
 
 ### 8. Date and Time of Next Meeting
 
-**Date:** 20/03/2024  
-**Time:** 11:00  
-**Location:** Booth 12 Laidlaw  
+**Date:** 
+**Time:**  
+**Location:**  
