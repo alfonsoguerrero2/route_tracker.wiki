@@ -33,21 +33,24 @@ In order to allocate the features that should be available to members of differe
 | Challenges which users can join | Training plans |
 | | Audio coaching |
 
+From this research, we have gathered that the basic functions across all of these platforms include the user being able to upload their own route and share this with others who use the app. The fundamental social aspects such as likes and comments on other users' posts are available in the free versions. The premium features include allowing users to download map data and to join or create smaller groups where they have the opportunity to share and compare their activity.
+
 Using this information, the availability of features will be partitioned as follows:
 
 Basic:
-- Upload Route
+- Upload and View Routes
 - Add Friends
 - Like Posts
+- Can add up to 10 friends
 
 Tier+:
-- Show multiple of a user's routes on a singular map
 - Download GPS data from the app/website
+- Can add an unlimited number of friends
 
 Mega Tier+:
 - Create friend groups 
-- View all of the most recent routes of a friend group you're a part of on one map (Shared Map)
-- Filter the HomePage feed so you can choose between Friends only view and Your posts only view or a view which contains all posts, your own and your friends'
+- View all of the most recent routes of friends in a friend group the user is a part of on one map (Shared Map)
+- Access to extra filters for posts on the Homepage
 
 Members of each subsequent tier will have access to the features in the previous tier.
  
