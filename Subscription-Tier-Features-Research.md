@@ -1,6 +1,6 @@
-For our application, we have decided we would have 3 different subscription tiers: <b> Basic, Tier+ and Mega Tier+ <b>
+For our application, we have decided we will have 3 different subscription tiers: <b> Basic, Tier+ and Mega Tier+ <b>
 
-In order to allocate the features that should be available to users of different tiers effectively, we have conducted some additional in-depth research. We have selected 3 apps from the initial SQIRO investigation, Strava, AllTrails and Map My Run to look at how they have separated out their free and paid features.
+In order to allocate the features that should be available to members of different tiers effectively, we have conducted some additional in-depth research in this area. We have selected 3 apps from the initial SQIRO investigation, Strava, AllTrails and Map My Run to look at how they have separated out their free and paid features.
 
 #### Strava
 
