@@ -39,17 +39,15 @@ Using this information, the availability of features will be partitioned as foll
 
 Basic:
 - Upload and View Routes
-- Add Friends
+- Add up to 10 Friends
 - Like Posts
-- Can add up to 10 friends
 
 Tier+:
 - Download GPS data from the app/website
 - Can add an unlimited number of friends
 
 Mega Tier+:
-- Create friend groups 
-- View all of the most recent routes of friends in a friend group the user is a part of on one map (Shared Map)
+- View all of the most recent routes of a user's friends on one map (Shared Map)
 - Access to extra filters for posts on the Homepage
 
 Members of each subsequent tier will have access to the features in the previous tier.
