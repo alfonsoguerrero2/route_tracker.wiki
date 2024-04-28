@@ -1,0 +1,1 @@
+After the completion of the third sprint, we carried out a final evaluation to ensure the website is still accessible.
