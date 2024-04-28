@@ -70,7 +70,7 @@ The tables below correspond to each web page, and they include if the issue will
 | Alternative Text  | Null or empty alternative text when the map is created | ? not sure (should the map have a title/label?) | N/A |
 | Structure | Well-structured  | No | N/A |
 | Screen Reader Accessibility | Orphaned form label 'Select a GPX File:' | Yes | Remove outer 'label' tag as this has been repeated twice |
-| Contrast | Very low contrast between text and background colours for the header ‘Add a New Post’ | Yes | Make the text colour darker; a dark grey or black would be best |
+| Contrast | Very low contrast between text and background colours for the header ‘Add a New Post’ | Yes | Make the text colour darker |
 | ARIA  | N/A  | N/A | N/A |
 
 ### Add Friends
@@ -80,7 +80,7 @@ The tables below correspond to each web page, and they include if the issue will
 | Headers       | In order  | N/A | N/A |
 | Alternative Text  | N/A  | N/A | N/A |
 | Structure | Well-structured | No | N/A |
-| Screen Reader Accessibility | Missing form label for search input bar. Layout Table used which can be difficult for screen readers to interpret without signage | Yes | Add a label to the search input. Add a 'th' header to the layout table |
+| Screen Reader Accessibility | Missing form label for search input bar. Layout Table used which can be difficult for screen readers to interpret without signage | Yes | Add a label 'role="presentation"' to the layout table |
 | Contrast | Passed | No | N/A |
 | ARIA  | N/A | N/A | N/A |
 
