@@ -69,7 +69,29 @@ This can be switched on to provide the user with information on how to navigate 
 # Add Post
 
 # Add Friends
+The Friends page can only be used by those with at least a Basic Tier subscription.
+If a only holds a free account, the page will appear as follows:
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/e868df36-9f95-45da-bac2-ce615422be24)
+
+
 
 # Your Profile 
+Clicking on this icon on the sidebar will take the user to their profile page. 
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/a07e7c94-86a9-40ce-af10-a805a08374f4)
+
+
+Here, they can see their profile details and change their username using the form at the bottom of the page:
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/8f6c7b5e-160c-4c06-a799-b1c7535b08d8)
+
+
+There are also options to delete their account if they wish or upgrade their subscription
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/4abe71f4-284c-421b-b857-d7ab00bc47c6)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/54ccf066-0692-41f6-93c4-58e06a46a37e)
+
 
 # Shared Map
+The Friends page can only be accessed by those with a Mega+ Tier subscription. 
