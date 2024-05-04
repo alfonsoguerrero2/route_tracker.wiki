@@ -13,16 +13,46 @@ If this is a user's first visit to the website, they will need to sign up for an
 
 If they already have an account, they can click "Log In" on the right instead and they will be redirected to the login page.
 
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/73ef464b-a5e4-446d-b6c2-b844de063cfa)
-
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/6b89e466-9389-4242-a74f-e06acf3036b9)
 
 # Sign Up 
+Users must provide a valid email address, username and password for their account. 
+There are prompts below each input field to help users ensure their choice meets the criteria.
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/d0213099-66a4-4ae9-b60e-eedb13f1a9db)
+
 
 # Log In
+Enter your username and password in the correct fields to log into your account.
 
 # Choosing a subscription
+Once a user has logged in and if they do not currently have a subscription, they will be redirected to this page.
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/48077b73-3e24-4a78-813e-a227c985742b)
+
+Here, they can to purchase one by clicking "Buy Now" on the tier of their choice. 
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/e49cbb07-4cdf-46f7-a5b7-c3c808d210f4)
+
+This will take them to the Stripe Payment screen where they must enter their card details to confirm their subscription.
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/679ca283-6e75-45af-b679-0ad6d00d670a)
+
+After their payment is confirmed, they will be directed to their Home page and the features available on their subscription tier will be unlocked so they will be able to access those pages using the sidebar.
+
+
+If they choose not to purchase a subscription, they can get to their Homepage by clicking the "house" icon on the sidebar.
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/b8d31f46-4e34-48a5-a187-6d61153f6783)
+
 
 # Homepage
+This is the page where users can see all the routes they have uploaded (and additionally those of their friends if they have *any* paid subscription)
+
+In the top right corner, they will find a toggle which turns on a tutorial:
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/73961a64-79c5-4f5f-9f02-9c9ca0e1201c)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/09bd7ae6-12c2-4c55-b2c0-1573df911aff)
+
+This can be switched on to provide the user with information on how to navigate around the page and use the available features. This is available on other pages and can be switched on and off as they please. 
 
 # Add Post
 
