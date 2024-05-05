@@ -66,15 +66,22 @@ In the top right corner, they will find a toggle which turns on a tutorial:
 
 This can be switched on to provide the user with information on how to navigate around the page and use the available features. This is available on other pages and can be switched on and off as they please. 
 
-## Add Post
+
+The main section shows all of the user's posted routes and if they hold any of our paid memberships, they can also use the toggle to switch between their posts and those of their friends. Additionally, paid members can add comments and like their friend's posts.
+
+## Add a Post
+Here is where users can post a route to their profile. First, enter a name for the route in the input box provided and then select the button below to choose the file for your route. Note that the only file format that can be uploaded is GPX. 
+
+After the user clicks "Post" they will be taken to the Homepage and scrolling to the bottom of the page will reveal the most recently published post.
 
 ## Add Friends
 The Friends page can only be used by those with at least a Basic Tier subscription.
-If a only holds a free account, the page will appear as follows:
+If a user only holds a free account, the page will appear as follows:
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/e868df36-9f95-45da-bac2-ce615422be24)
 
 
+Otherwise, the user can add any of the users in the left hand side box as a friend and once they have done this, the new friend's username will appear in the "My Friends" list on the right. From here, they can see their friend's posts and profile.
 
 ## Your Profile 
 Clicking on this icon on the sidebar will take the user to their profile page. 
@@ -93,5 +100,9 @@ There are also options to delete their account if they wish or upgrade their sub
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/54ccf066-0692-41f6-93c4-58e06a46a37e)
 
 
+### My Posts
+If the users clicks on "My Posts" they will be taken to a page which shows all of their uploaded routes. Here, they can delete posts and if they hold a Mega tier subscription, can also download the GPX data for any of their posts by clicking the "download" button.
+
+
 ## Shared Map
-The Friends page can only be accessed by those with a Mega+ Tier subscription. 
+The Shared Map can only be accessed by those with a Mega+ Tier subscription. 
