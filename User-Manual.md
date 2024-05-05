@@ -39,17 +39,20 @@ Here, they can to purchase one by clicking "Buy Now" on the tier of their choice
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/e49cbb07-4cdf-46f7-a5b7-c3c808d210f4)
 
 
+### Payment 
+
 This will take them to the Stripe Payment screen where they must enter their card details to confirm their subscription.
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/679ca283-6e75-45af-b679-0ad6d00d670a)
 
 
-After their payment is confirmed, they will be directed to their Home page and the features available on their subscription tier will be unlocked so they will be able to access those pages using the sidebar.
+After their payment is confirmed, they will be directed to their Profile page where they can see their changed Subscription Type. The features available on their subscription tier will be unlocked and accessible using the sidebar.
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/278faee0-1b76-4240-bb92-eb4b6a33b98d)
+> After purchasing a "Mega tier+" subscription
 
 
-
-
-If they choose not to purchase a subscription, they can get to their Homepage by clicking the "house" icon on the sidebar.
+If they choose not to purchase a subscription, they can get to their Homepage by clicking the "Home" icon on the sidebar.
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/b8d31f46-4e34-48a5-a187-6d61153f6783)
 
@@ -69,6 +72,8 @@ This can be switched on to provide the user with tips on how to navigate around 
 
 
 The main section shows all of the user's posted routes and if they hold any of our paid memberships, they can also use the toggle to switch between their posts and those of their friends. Additionally, paid members can add comments and like their friend's posts.
+
+
 
 ## Add a Post
 Here is where users can post a route to their profile. First, enter a name for the route in the input box provided and then select the button below to choose the file for your route. Note that the only file format that can be uploaded is GPX. 
@@ -98,6 +103,7 @@ Here, they can see their profile details and change their username using the for
 There are also options to delete their account if they wish or upgrade their subscription
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/4abe71f4-284c-421b-b857-d7ab00bc47c6)
+
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/54ccf066-0692-41f6-93c4-58e06a46a37e)
 
 
