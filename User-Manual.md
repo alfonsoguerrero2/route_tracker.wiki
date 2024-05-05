@@ -59,10 +59,7 @@ This is the page where users can see all the routes uploaded (and additionally t
 
 In the top right corner, they will find a toggle which turns on a tutorial:
 
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/0ea71b1c-5e94-4f33-beb1-98109f7b99fd)
-
-
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/73961a64-79c5-4f5f-9f02-9c9ca0e1201c)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/3ca2e6f4-1f30-4163-a826-1bb35a3e091e)
 
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/09bd7ae6-12c2-4c55-b2c0-1573df911aff)
