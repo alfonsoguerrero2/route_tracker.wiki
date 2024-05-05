@@ -1,6 +1,6 @@
 This manual details how users can make the most of the functionality available on our website.
 
-# Welcome and Landing Page
+## Welcome and Landing Page
 On first visit to the website, users will land on our welcome page. Here is where they find information on the subscriptions available. Hovering over each box under "Our Plans" will reveal more detail on the features in each tier. 
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/672a9e56-b69f-487c-86b2-23c91096c8a8)
@@ -18,17 +18,17 @@ If they already have an account, they can click "Log In" on the right instead an
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/6b89e466-9389-4242-a74f-e06acf3036b9)
 
 
-# Sign Up 
+## Sign Up 
 Users must provide a valid email address, username and password for their account. 
 There are prompts below each input field to help users ensure their choice meets the criteria.
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/d0213099-66a4-4ae9-b60e-eedb13f1a9db)
 
 
-# Log In
+## Log In
 Enter your username and password in the correct fields to log into your account.
 
-# Choosing a subscription
+## Choosing a subscription
 Once a user has logged in and if they do not currently have a subscription, they will be redirected to this page.
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/48077b73-3e24-4a78-813e-a227c985742b)
@@ -54,7 +54,7 @@ If they choose not to purchase a subscription, they can get to their Homepage by
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/b8d31f46-4e34-48a5-a187-6d61153f6783)
 
 
-# Homepage
+## Homepage
 This is the page where users can see all the routes they have uploaded (and additionally those of their friends if they have *any* paid subscription)
 
 In the top right corner, they will find a toggle which turns on a tutorial:
@@ -66,9 +66,9 @@ In the top right corner, they will find a toggle which turns on a tutorial:
 
 This can be switched on to provide the user with information on how to navigate around the page and use the available features. This is available on other pages and can be switched on and off as they please. 
 
-# Add Post
+## Add Post
 
-# Add Friends
+## Add Friends
 The Friends page can only be used by those with at least a Basic Tier subscription.
 If a only holds a free account, the page will appear as follows:
 
@@ -76,7 +76,7 @@ If a only holds a free account, the page will appear as follows:
 
 
 
-# Your Profile 
+## Your Profile 
 Clicking on this icon on the sidebar will take the user to their profile page. 
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/a07e7c94-86a9-40ce-af10-a805a08374f4)
@@ -93,5 +93,5 @@ There are also options to delete their account if they wish or upgrade their sub
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/54ccf066-0692-41f6-93c4-58e06a46a37e)
 
 
-# Shared Map
+## Shared Map
 The Friends page can only be accessed by those with a Mega+ Tier subscription. 
