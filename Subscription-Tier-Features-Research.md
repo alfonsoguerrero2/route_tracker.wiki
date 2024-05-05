@@ -38,19 +38,20 @@ From this research, we have gathered that the basic functions across all of thes
 Using this information, the availability of features will be partitioned as follows:
 
 Free:
-- Upload and View Routes
+- View all Routes on the website
 
 Basic:
+- Upload your own routes and view them on the homepage
 - Add up to 10 Friends
 - Like Posts
 
 Tier+:
-- Download GPS data from the app/website
+- Download GPS data from the website
 - Can add an unlimited number of friends
 
 Mega Tier+:
 - View all of the most recent routes of a user's friends on one map (Shared Map)
-- Access to extra filters for posts on the Homepage
+- Access to a toggle to see their friends' posts in a separate view on the Homepage
 
 Members of each subsequent tier will have access to the features in the previous tier.
  
