@@ -6,7 +6,7 @@ In order to allocate the features that should be available to members of differe
 ## Research
 
 
-#### Strava
+### Strava
 
 | Free Features | Paid Features |
 | ------------- | ------------- |
@@ -20,7 +20,7 @@ In order to allocate the features that should be available to members of differe
 | | Can see other users' statistics for the same route and compare |
 | | Beacon on smartphone - send live location |
 
-#### AllTrails
+### AllTrails
 
 | Free Features | Paid Features |
 | ------------- | ------------- |
@@ -29,7 +29,7 @@ In order to allocate the features that should be available to members of differe
 | | Print maps |
 | | 3d maps |
 
-#### Map My Run
+### Map My Run
 
 | Free Features | Paid Features |
 | ------------- | ------------- |
@@ -45,21 +45,22 @@ From this research, we have gathered that the basic functions across all of thes
 
 Using this information, the availability of features will be partitioned as follows:
 
-Free:
+#### Free:
 - View all Routes on the website
 
-Basic:
+#### Basic:
 - Upload your own routes and view them on the homepage
 - Add up to 10 Friends
 - Like Posts
 
-Tier+:
+#### Tier+:
 - Download GPS data from the website
 - Can add an unlimited number of friends
 
-Mega Tier+:
+#### Mega Tier+:
 - View all of the most recent routes of a user's friends on one map (Shared Map)
 - Access to a toggle to see their friends' posts in a separate view on the Homepage
 
-Members of each subsequent tier will have access to the features in the previous tier.
+> Members of each subsequent tier will have access to the features in the previous tier.
+
  
