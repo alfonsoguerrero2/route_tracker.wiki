@@ -1,6 +1,6 @@
-After the completion of the third sprint, we carried out a final evaluation to ensure the website is still accessible.
+After the completion of the third sprint, a final evaluation was carried out to ensure the website still meets the standards accessibility.
 
-First, we revised the proposed changes from the previous evaluation to see if those were implemented successfully
+First, the proposed changes from the previous evaluation were revised to see if those were implemented successfully and if not, what the alternative solution was:
 
 | Proposed change | Implemented? |
 | --------------- | ------------ |
@@ -14,18 +14,71 @@ First, we revised the proposed changes from the previous evaluation to see if th
 | Add a label 'role="presentation"' to the layout table on Add Friends page | Yes |
 
 
-Since last sprint, extra pages have been added and some have had significant changes, so we carried out an evaluation of those too. The outcome of this is detailed below:
+Since the last sprint, extra pages have been added and some have had significant changes, so a re-evaluation of these pages were also carried out. When looking at these pages, they were tested with the full functionality enabled. The outcome of the evaluation is detailed below:
 
 (Pages: comments, shared map again, homepage, friend profile, all admin pages)
 
 
+### Home Page
+
+| Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
+| ------------- | ------------- | ------------ | ----------------------- | ---------------- |
+| Headers       | Skipped from h1 to h5  | No, there are no other headers present after the h5 size so it is not out of order and therefore still understood by a screen reader | N/A | N/A |
+| Alternative Text  | N/A | N/A | N/A | N/A |
+| Structure | Well-structured | No | N/A | N/A |
+| Screen Reader Accessibility | N/A | N/A | N/A| N/A |
+| Contrast | N/A | N/A| N/A | N/A |
+| ARIA  | N/A | N/A | N/A | N/A |
+
+
+### Comments page
+
+| Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
+| ------------- | ------------- | ------------ | ----------------------- | ---------------- |
+| Headers       | Empty header above the map  | Yes | remove the header tag and replace with a paragraph tag | - |
+| Alternative Text  | Orphaned form label for the prompt text and no label on the "Post" button | Yes | Remove the extra "label" tag; the "Post" button however does not need a label as it is a submit button | - |
+| Structure | Well-structured | No | N/A | N/A |
+| Screen Reader Accessibility | N/A | N/A | N/A| N/A |
+| Contrast | N/A | N/A| N/A | N/A |
+| ARIA  | N/A | N/A | N/A | N/A |
+
+
+### Friend Profile
+
+| Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
+| ------------- | ------------- | ------------ | ----------------------- | ---------------- |
+| Headers       | Skipped from h1 to h5  | Yes  | N/A | |
+| Alternative Text  | N/A  | N/A| N/A | |
+| Structure | Well-structured | No | N/A | |
+| Screen Reader Accessibility | N/A | N/A | N/A||
+| Contrast | N/A | N/A| N/A ||
+| ARIA  | N/A | N/A | N/A ||
+
+
+### My Posts
+
+| Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
+| ------------- | ------------- | ------------ | ----------------------- | ---------------- |
+| Headers       | Skipped from h1 to h5  | Yes  | N/A | |
+| Alternative Text  | N/A  | N/A| N/A | |
+| Structure | Well-structured | No | N/A | |
+| Screen Reader Accessibility | N/A | N/A | N/A||
+| Contrast | N/A | N/A| N/A ||
+| ARIA  | N/A | N/A | N/A ||
+
+
 ### Shared Map
 
-| Attribute     | Comment       | Fix needed?  | How it will be resolved|
-| ------------- | ------------- | ------------ | ---------------------- |
-| Headers       | In order  | No  | N/A |
-| Alternative Text  | N/A  | N/A| N/A |
-| Structure | Well-structured | No | N/A |
-| Screen Reader Accessibility | N/A | N/A | N/A|
-| Contrast | N/A | N/A| N/A |
-| ARIA  | N/A | N/A | N/A |
+| Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
+| ------------- | ------------- | ------------ | ----------------------- | ---------------- |
+| Headers       | Skipped from h1 to h5  | Yes  | N/A | |
+| Alternative Text  | N/A  | N/A| N/A | |
+| Structure | Well-structured | No | N/A | |
+| Screen Reader Accessibility | N/A | N/A | N/A||
+| Contrast | N/A | N/A| N/A ||
+| ARIA  | N/A | N/A | N/A ||
+
+### Admin
+
+Any pages which were not covered again had the same outcome as the previous sprint evaluation.
+
