@@ -2,6 +2,10 @@ For our application, we have decided we will have 3 different subscription tiers
 
 In order to allocate the features that should be available to members of different tiers effectively, we have conducted some additional in-depth research in this area. We have selected 3 apps from the initial SQIRO investigation, Strava, AllTrails and Map My Run to look at how they have separated out their free and paid features.
 
+
+## Research
+
+
 #### Strava
 
 | Free Features | Paid Features |
@@ -34,6 +38,10 @@ In order to allocate the features that should be available to members of differe
 | | Audio coaching |
 
 From this research, we have gathered that the basic functions across all of these platforms include the user being able to upload their own route and share this with others who use the app. The fundamental social aspects such as likes and comments on other users' posts are available in the free versions. The premium features include allowing users to download map data and to join or create smaller groups where they have the opportunity to share and compare their activity.
+
+
+## Chosen allocation of functionality
+
 
 Using this information, the availability of features will be partitioned as follows:
 
