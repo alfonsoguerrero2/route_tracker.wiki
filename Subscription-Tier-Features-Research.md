@@ -61,6 +61,5 @@ Using this information, the availability of features will be partitioned as foll
 - View all of the most recent routes of a user's friends on one map (Shared Map)
 - Access to a toggle to see their friends' posts in a separate view on the Homepage
 
-> Members of each subsequent tier will have access to the features in the previous tier.
 
- 
+> Members of each subsequent tier will have access to the features in the previous tier.
