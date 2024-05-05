@@ -10,4 +10,4 @@ Here you can find links to all of our meeting minutes over the entire project:
 
 ## Review Meetings
 * [Sprint One Outcomes](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/Sprint-One-Outcomes-%E2%80%90-Minutes)
-* [Sprint Two Outcomes]
+* [Sprint Two Outcomes](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/Sprint-Two-Outcomes-‐-Minutes)
