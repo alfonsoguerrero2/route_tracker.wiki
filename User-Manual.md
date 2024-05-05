@@ -102,8 +102,8 @@ There are also options to delete their account if they wish or upgrade their sub
 
 
 ### My Posts
-If the users clicks on "My Posts" they will be taken to a page which shows all of their uploaded routes. Here, they can delete posts and if they hold a Mega tier subscription, can also download the GPX data for any of their posts by clicking the "download" button.
+If the users clicks on "My Posts" they will be taken to a page which shows all of their uploaded routes. Here, they can delete posts and if they hold a Tier+ subscription, can also download the GPX data for any of their posts by clicking the "download" button.
 
 
 ## Shared Map
-The Shared Map can only be accessed by those with a Mega+ Tier subscription. 
+The Shared Map can only be accessed by those with a Mega Tier+ subscription. 
