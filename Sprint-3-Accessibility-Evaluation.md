@@ -1,4 +1,4 @@
-After the completion of the third sprint, a final evaluation was carried out to ensure the website still meets the standards accessibility.
+After the completion of the third sprint, a final evaluation was carried out to ensure the website still meets the accessibility standards.
 
 First, the proposed changes from the previous evaluation were revised to see if those were implemented successfully and if not, what the alternative solution was:
 
