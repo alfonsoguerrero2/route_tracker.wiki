@@ -37,8 +37,10 @@ From this research, we have gathered that the basic functions across all of thes
 
 Using this information, the availability of features will be partitioned as follows:
 
-Basic:
+Free:
 - Upload and View Routes
+
+Basic:
 - Add up to 10 Friends
 - Like Posts
 
