@@ -6,7 +6,7 @@ On first visit to the website, users will land on our welcome page. Here is wher
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/672a9e56-b69f-487c-86b2-23c91096c8a8)
 
 
-Without a paid subscription, users are still able to upload their routes and view them in "My Posts".
+Without a paid subscription, users are still able to view all routes which have been uploaded to the website on their homepage.
 
 If this is a user's first visit to the website, they will need to sign up for an account by scrolling to the bottom of the page and clicking the "Sign up" button on the left.
 
@@ -55,16 +55,20 @@ If they choose not to purchase a subscription, they can get to their Homepage by
 
 
 ## Homepage
-This is the page where users can see all the routes they have uploaded (and additionally those of their friends if they have *any* paid subscription)
+This is the page where users can see all the routes uploaded (and additionally those of their friends if they have *any* paid subscription)
 
 In the top right corner, they will find a toggle which turns on a tutorial:
 
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/0ea71b1c-5e94-4f33-beb1-98109f7b99fd)
+
+
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/73961a64-79c5-4f5f-9f02-9c9ca0e1201c)
+
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/09bd7ae6-12c2-4c55-b2c0-1573df911aff)
 
 
-This can be switched on to provide the user with information on how to navigate around the page and use the available features. This is available on other pages and can be switched on and off as they please. 
+This can be switched on to provide the user with tips on how to navigate around the page and use the available features. This is available on other pages and can be switched on or off at any time. 
 
 
 The main section shows all of the user's posted routes and if they hold any of our paid memberships, they can also use the toggle to switch between their posts and those of their friends. Additionally, paid members can add comments and like their friend's posts.
