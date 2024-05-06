@@ -87,7 +87,29 @@ If a user only holds a free account, the page will appear as follows:
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/e868df36-9f95-45da-bac2-ce615422be24)
 
 
-Otherwise, the user can add any of the users in the left hand side box as a friend and once they have done this, the new friend's username will appear in the "My Friends" list on the right. From here, they can see their friend's posts and profile.
+Otherwise, the user can add any of the users in the left hand side box as a friend and once they have done this, their username will appear in the "Following" list on the right. 
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/3763f71d-5b77-4f38-b818-51009cc5ecd7)
+
+In order to see another other person's posts, that person must have also added the user as a friend:
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/e68d884e-2055-4c0c-a84b-7855c0e4058e)
+>  The other user will show as a "Follower" if they are not mutual friends
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/86cba76b-8de2-4495-a1ff-0bc774bbb064)
+
+
+And if they scroll down, they will now see the new friend in their "Friends" list:
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/9a2b0a33-2106-4d9b-be00-83fb22c312e3)
+
+
+From here, they can see their friend's posts and profile by clicking the "View" button:
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/e6919c0a-f522-4b47-90c3-a39da2049b30)
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/6758e728-9bc7-44b0-b2a7-4245aad024df)
+
 
 ## Your Profile 
 Clicking on this icon on the sidebar will take the user to their profile page. 
@@ -108,8 +130,19 @@ There are also options to delete their account if they wish or upgrade their sub
 
 
 ### My Posts
-If the users clicks on "My Posts" they will be taken to a page which shows all of their uploaded routes. Here, they can delete posts and if they hold a Tier+ subscription, can also download the GPX data for any of their posts by clicking the "download" button.
+If the user clicks on "My Posts" they will be taken to a page which shows all of their uploaded routes. Here, they can delete posts and if they hold a Tier+ subscription, can also download the GPX data for any of their posts by clicking the "Download" button.
 
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/24c09a30-7adb-4c21-8d2c-44e617341a7e)
+
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/80fd7172-c78d-43c9-806e-ed033a066b0d)
+>  After scrolling down they'll see the "Remove" and "Download" buttons
 
 ## Shared Map
 The Shared Map can only be accessed by those with a Mega Tier+ subscription. 
+
+Here you can view your friends' routes all on one map:
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/77cf2148-2c63-4404-b04d-18a2d6dac29f)
+>  Both friends' routes are marked but users may have to zoom out in order to move around the map to see them
+
