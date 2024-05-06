@@ -7,7 +7,7 @@ First, the proposed changes from the previous evaluation were revised to see if 
 | Change 'Our Plans' to size h3 on Landing Page | Yes |
 | Add a header on the Sign Up page as the text 'Already with us?' is size h2 | Changed the header size of 'Already with us?' to h1 instead |
 | Label the sidebar | Added label 'Open Sidebar' |
-| Add alt text to the maps | - |
+| Add alternative text to the map on Add Post page | We have removed the map from the page altogether |
 | Remove outer 'label' tag as it has been repeated twice on Add Post Page | Yes |
 | Change the title on Add Post page to be a darker colour | Yes |
 | Add label to the search input bar on Add Friends page | Yes |
@@ -60,24 +60,24 @@ Since the last sprint, extra pages have been added and some have had significant
 
 | Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
 | ------------- | ------------- | ------------ | ----------------------- | ---------------- |
-| Headers       | Skipped from h1 to h5  | Yes  | N/A | |
-| Alternative Text  | N/A  | N/A| N/A | |
-| Structure | Well-structured | No | N/A | |
+| Headers       | Skipped from h1 to h5  | No - there are no other headers after h5 so screen readers will still be able to understand and communicate the content effectively | N/A | N/A |
+| Alternative Text  | N/A | N/A| N/A | N/A |
+| Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A||
-| Contrast | N/A | N/A| N/A ||
-| ARIA  | N/A | N/A | N/A ||
+| Contrast | N/A | N/A| N/A | N/A |
+| ARIA  | N/A | N/A | N/A | N/A |
 
 
 ### Shared Map
 
 | Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
 | ------------- | ------------- | ------------ | ----------------------- | ---------------- |
-| Headers       | Skipped from h1 to h5  | Yes  | N/A | |
-| Alternative Text  | N/A  | N/A| N/A | |
-| Structure | Well-structured | No | N/A | |
+| Headers       | Ordered  | No | N/A | N/A |
+| Alternative Text  | N/A  | N/A| N/A | N/A |
+| Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A||
-| Contrast | N/A | N/A| N/A ||
-| ARIA  | N/A | N/A | N/A ||
+| Contrast | N/A | N/A| N/A | N/A |
+| ARIA  | N/A | N/A | N/A | N/A |
 
 
 ## Admin
