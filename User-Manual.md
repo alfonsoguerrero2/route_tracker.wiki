@@ -28,6 +28,14 @@ There are prompts below each input field to help users ensure their choice meets
 ## Log In
 Enter your username and password in the correct fields to log into your account.
 
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/a9674d51-dd18-4509-8ded-a5cce531b36c)
+
+
+Additionally, the Sign Up and Info buttons can be found by scrolling down:
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/b01dd704-7711-4ef5-82c6-3248c13e2122)
+
+
 ## Choosing a subscription
 Once a user has logged in and if they do not currently have a subscription, they will be redirected to this page.
 
