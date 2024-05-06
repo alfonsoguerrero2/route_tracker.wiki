@@ -1,4 +1,4 @@
-This manual details how users can make the most of the functionality available on our website.
+Welcome to the User Manual. This manual details how users can make the most of the functionality available on our website.
 
 ## Welcome and Landing Page
 On first visit to the website, users will land on our welcome page. Here is where they find information on the subscriptions available. Hovering over each box under "Our Plans" will reveal more detail on the features in each tier. 
