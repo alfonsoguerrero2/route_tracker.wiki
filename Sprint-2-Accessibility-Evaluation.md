@@ -34,7 +34,7 @@ The tables below correspond to each web page, and they include if the issue will
 | Attribute     | Comment       | Fix needed?  | How it will be resolved|
 | ------------- | ------------- | ------------ | ---------------------- |
 | Headers       | Missing 'h1' size  | No - The space where a text header would be is filled with our logo instead | N/A |
-| Alternative Text  | Suspicious alternative text on the logo | No - The text currently says 'logo' which is descriptive enough | N/A |
+| Alternative Text  | Suspicious alternative text on the logo | Yes | Change the text to say "Logo which reads 'RouteTracker'"|
 | Structure | Well-structured  | No      | N/A  |
 | Screen Reader Accessibility | Well-labelled form input boxes and buttons | No | N/A |
 | Contrast | Passed - Acceptable ratio  | No | N/A  |
@@ -56,7 +56,7 @@ The tables below correspond to each web page, and they include if the issue will
 | Attribute     | Comment       | Fix needed?  | How it will be resolved|
 | ------------- | ------------- | ------------ | ---------------------- |
 | Headers       | Skipped headers 'h2' to 'h4'  | No - There is only one main heading on the page, the 'h5' sized text is for a smaller element so the text size needs to correspond so it fits in the frame      | N/A |
-| Alternative Text  | Nearby images have the same alternative text (Markers on the map)  | No?* - (not sure what the markers currently label, start and end?) | N/A |
+| Alternative Text  | Nearby images have the same alternative text (Buttons to zoom in and out on map)  | No - This is for the map zoom buttons which are automatically generated with leaflet so no alternative text can be added | N/A |
 | Structure | Well-structured  | No | N/A  |
 | Screen Reader Accessibility | Well-labelled form input boxes | No | N/A |
 | Contrast | Passed | No | N/A |
@@ -103,5 +103,5 @@ The tables below correspond to each web page, and they include if the issue will
 | Alternative Text  | N/A  | N/A| N/A |
 | Structure | Well-structured | No | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A|
-| Contrast | N/A | N/A| N/A |
+| Contrast | Passed | N/A| N/A |
 | ARIA  | N/A | N/A | N/A |
