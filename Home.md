@@ -13,3 +13,5 @@ Welcome to the team-project-team-34 wiki! Please use the sidebar or the links be
 * [User Manual](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/User-Manual)
 
 * [Testing](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/Testing)
+
+* [Final Backlog Checklist](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/Final-Backlog-Checklist)
