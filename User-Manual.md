@@ -49,7 +49,7 @@ This will take them to the Stripe Payment screen where they must enter their car
 After their payment is confirmed, they will be directed to their Profile page where they can see their changed Subscription Type. The features available on their subscription tier will be unlocked and accessible using the sidebar.
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/278faee0-1b76-4240-bb92-eb4b6a33b98d)
-> After purchasing a "Mega tier+" subscription
+> After purchasing a "Mega Tier+" subscription
 
 
 If they choose not to purchase a subscription, they can get to their Homepage by clicking the "Home" icon on the sidebar.
