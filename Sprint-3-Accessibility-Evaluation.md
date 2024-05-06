@@ -8,7 +8,7 @@ First, the proposed changes from the previous evaluation were revised to see if 
 | Add a header on the Sign Up page as the text 'Already with us?' is size h2 | Changed the header size of 'Already with us?' to h1 instead |
 | Label the sidebar | Added label 'Open Sidebar' |
 | Add alt text to the maps | - |
-| Remove outer 'label' tag as it has been repeated twice on Add Post Page | - |
+| Remove outer 'label' tag as it has been repeated twice on Add Post Page | Yes |
 | Change the title on Add Post page to be a darker colour | Yes |
 | Add label to the search input bar on Add Friends page | Yes |
 | Add a label 'role="presentation"' to the layout table on Add Friends page | Yes |
@@ -18,6 +18,7 @@ Since the last sprint, extra pages have been added and some have had significant
 
 (Pages: comments, shared map again, homepage, friend profile, all admin pages)
 
+## Main Website
 
 ### Home Page
 
@@ -35,7 +36,7 @@ Since the last sprint, extra pages have been added and some have had significant
 
 | Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
 | ------------- | ------------- | ------------ | ----------------------- | ---------------- |
-| Headers       | Empty header above the map  | Yes | remove the header tag and replace with a paragraph tag | - |
+| Headers       | Empty header above the map  | Yes | Remove the header tag and replace with a paragraph tag | - |
 | Alternative Text  | Orphaned form label for the prompt text and no label on the "Post" button | Yes | Remove the extra "label" tag; the "Post" button however does not need a label as it is a submit button | - |
 | Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A| N/A |
@@ -47,7 +48,7 @@ Since the last sprint, extra pages have been added and some have had significant
 
 | Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
 | ------------- | ------------- | ------------ | ----------------------- | ---------------- |
-| Headers       | Skipped from h1 to h5  | Yes  | N/A | |
+| Headers       | | Yes  | N/A | |
 | Alternative Text  | N/A  | N/A| N/A | |
 | Structure | Well-structured | No | N/A | |
 | Screen Reader Accessibility | N/A | N/A | N/A||
@@ -78,7 +79,41 @@ Since the last sprint, extra pages have been added and some have had significant
 | Contrast | N/A | N/A| N/A ||
 | ARIA  | N/A | N/A | N/A ||
 
-### Admin
+
+## Admin
+
+### Admin main view
+
+| Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
+| ------------- | ------------- | ------------ | ----------------------- | ---------------- |
+| Headers       | In order  | No  | N/A | N/A |
+| Alternative Text  | Need to add a label to the sidebar toggle | Yes | Add label "Open Sidebar" | Yes |
+| Structure | Well-structured | No | N/A | N/A |
+| Screen Reader Accessibility | N/A | N/A | N/A| N/A |
+| Contrast | N/A | N/A| N/A | N/A |
+| ARIA  | N/A | N/A | N/A | N/A |
+
+### View Users
+
+| Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
+| ------------- | ------------- | ------------ | ----------------------- | ---------------- |
+| Headers       | In order  | No  | N/A | N/A |
+| Alternative Text  | The search bar and filter selection menu need to have a label  | Yes | Add aria-labels of "searchInput" and "filterSearch" | Yes |
+| Structure | Well-structured | No | N/A | N/A |
+| Screen Reader Accessibility | N/A | N/A | N/A | N/A |
+| Contrast | N/A | N/A| N/A | N/A |
+| ARIA  | N/A | N/A | N/A | N/A |
+
+### View Posts
+
+| Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
+| ------------- | ------------- | ------------ | ----------------------- | ---------------- |
+| Headers       | In order | No  | N/A | N/A |
+| Alternative Text  | The search bar and filter selection menu need to have a label  | Yes | Add aria-labels of "searchInput" and "filterSearch" | Yes |
+| Structure | Well-structured | No | N/A | N/A |
+| Screen Reader Accessibility | N/A | N/A | N/A | N/A |
+| Contrast | N/A | N/A| N/A | N/A|
+| ARIA  | N/A | N/A | N/A | N/A |
 
 Any pages which were not covered again had the same outcome as the previous sprint evaluation.
 
