@@ -12,11 +12,11 @@ First, the proposed changes from the previous evaluation were revised to see if 
 | Change the title on Add Post page to be a darker colour | Yes |
 | Add label to the search input bar on Add Friends page | Yes |
 | Add a label 'role="presentation"' to the layout table on Add Friends page | Yes |
+| Change the  alternative text on the Logo to say "Logo which reads 'RouteTracker'" | Yes |
 
 
 Since the last sprint, extra pages have been added and some have had significant changes, so a re-evaluation of these pages were also carried out. When looking at these pages, they were tested with the full functionality enabled. The outcome of the evaluation is detailed below:
 
-(Pages: comments, shared map again, homepage, friend profile, all admin pages)
 
 ## Main Website
 
@@ -25,7 +25,7 @@ Since the last sprint, extra pages have been added and some have had significant
 | Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
 | ------------- | ------------- | ------------ | ----------------------- | ---------------- |
 | Headers       | Skipped from h1 to h5  | No, there are no other headers present after the h5 size so it is not out of order and therefore still understood by a screen reader | N/A | N/A |
-| Alternative Text  | N/A | N/A | N/A | N/A |
+| Alternative Text  | All images have alternative text | No | N/A | N/A |
 | Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A| N/A |
 | Contrast | N/A | N/A| N/A | N/A |
@@ -115,5 +115,5 @@ Since the last sprint, extra pages have been added and some have had significant
 | Contrast | N/A | N/A| N/A | N/A|
 | ARIA  | N/A | N/A | N/A | N/A |
 
-Any pages which were not covered again had the same outcome as the previous sprint evaluation.
+Any pages which were not covered again had the same outcome as the previous sprint evaluation or the issues have been resolved in the revision of action above.
 
