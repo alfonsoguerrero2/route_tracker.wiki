@@ -67,7 +67,7 @@ The tables below correspond to each web page, and they include if the issue will
 | Attribute     | Comment       | Fix needed?  | How it will be resolved|
 | ------------- | ------------- | ------------ | ---------------------- |
 | Headers       | In order  | No      | N/A |
-| Alternative Text  | Null or empty alternative text when the map is created | ? not sure (should the map have a title/label?) | N/A |
+| Alternative Text  | Null or empty alternative text when the map is created | Yes | Add alternative text of 'map' |
 | Structure | Well-structured  | No | N/A |
 | Screen Reader Accessibility | Orphaned form label 'Select a GPX File:' | No - the fix would require adding a 'for' tag but there is already one present | N/A |
 | Contrast | Very low contrast between text and background colours for the header ‘Add a New Post’ | Yes | Make the text colour darker |
