@@ -69,7 +69,7 @@ The tables below correspond to each web page, and they include if the issue will
 | Headers       | In order  | No      | N/A |
 | Alternative Text  | Null or empty alternative text when the map is created | ? not sure (should the map have a title/label?) | N/A |
 | Structure | Well-structured  | No | N/A |
-| Screen Reader Accessibility | Orphaned form label 'Select a GPX File:' | Yes | Remove outer 'label' tag as this has been repeated twice |
+| Screen Reader Accessibility | Orphaned form label 'Select a GPX File:' | No - the fix would require adding a 'for' tag but there is already one present | N/A |
 | Contrast | Very low contrast between text and background colours for the header ‘Add a New Post’ | Yes | Make the text colour darker |
 | ARIA  | N/A  | N/A | N/A |
 
