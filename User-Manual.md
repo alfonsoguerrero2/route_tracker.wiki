@@ -70,19 +70,30 @@ If they choose not to purchase a subscription, they can get to their Homepage by
 ## Homepage
 This is the page where users can see all the routes uploaded (and additionally those of their friends if they have *any* paid subscription)
 
+### Walkthrough/Tutorial
+
 In the top right corner, they will find a toggle which turns on a tutorial:
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/3ca2e6f4-1f30-4163-a826-1bb35a3e091e)
 
 
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/09bd7ae6-12c2-4c55-b2c0-1573df911aff)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/18b96453-3daa-4fc1-b7a3-43d2fb199fbf)
 
 
 This can be switched on to provide the user with tips on how to navigate around the page and use the available features. This is available on other pages and can be switched on or off at any time. 
 
+### See Posts
 
-The main section shows all of the user's posted routes and if they hold any of our paid memberships, they can also use the toggle to switch between their posts and those of their friends. Additionally, paid members can add comments and like their friend's posts.
+The main section shows all posted routes and if they hold any of our paid memberships, they can also use the toggle to switch between their posts and those of their friends. 
 
+
+Additionally, paid members can add comments and like their friend's posts.
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/5ee50c1c-25d9-4b98-9796-d99e4f7a4d66)
+> With a paid membership
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/e4428140-f70c-4f5c-8399-7d5f8ec94ac9)
+> With a free membership
 
 
 ## Add a Post
