@@ -95,7 +95,7 @@ The sidebar can be opened by clicking the squares at the top, but it can also be
 
 The main section shows all posted routes and if they hold any of our paid memberships, they can also use the toggle to switch between their posts and those of their friends. 
 
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/bac7dd47-8c22-4df8-8fcc-a4f7f9d855d9)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/d564ae9a-b7f0-426f-bb8b-cae13a34fc20)
 
 
 Additionally, paid members can add comments and like their friend's posts.
@@ -163,16 +163,9 @@ Clicking on this icon on the sidebar will take the user to their profile page.
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/a07e7c94-86a9-40ce-af10-a805a08374f4)
 
 
-Here, they can see their profile details and change their username using the form at the bottom of the page:
+Here, they can see their profile details and alter their username, see their posts, delete their account and change their membership.
 
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/8f6c7b5e-160c-4c06-a799-b1c7535b08d8)
-
-
-There are also options to delete their account if they wish or upgrade their subscription
-
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/4abe71f4-284c-421b-b857-d7ab00bc47c6)
-
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/54ccf066-0692-41f6-93c4-58e06a46a37e)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/22a0da36-f37d-4d8b-a939-1e138b469ad5)
 
 
 ### My Posts
