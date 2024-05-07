@@ -29,8 +29,7 @@ Moderators are normal users but are made moderators by an admin. They have acces
 
 ### Edit Post
 
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/123949786/38841f3d-79b0-44f5-b689-c6fcfa24c9a1)
-
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/123949786/5e6bbc05-af74-4ba8-a583-10e9cac39441)
 ## Admin Users
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/123949786/b32b78e0-6608-4abd-b4bf-efe00f7fe891)
@@ -38,4 +37,4 @@ Moderators are normal users but are made moderators by an admin. They have acces
 
 ### Edit User
 
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/123949786/6561728d-3528-4404-8212-6d2efa53ebab)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/123949786/724713c8-1ee0-4ba5-acaa-3cec08f373b4)
