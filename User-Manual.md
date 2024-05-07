@@ -82,7 +82,7 @@ In the top right corner, they will find a toggle which turns on a tutorial:
 
 This can be switched on to provide the user with tips on how to navigate around the page and use the available features. This is available on other pages and can be switched on or off at any time. 
 
-### See Posts
+### Posted Routes
 
 The main section shows all posted routes and if they hold any of our paid memberships, they can also use the toggle to switch between their posts and those of their friends. 
 
@@ -91,6 +91,8 @@ Additionally, paid members can add comments and like their friend's posts.
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/5ee50c1c-25d9-4b98-9796-d99e4f7a4d66)
 > With a paid membership
+
+<br>
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/e4428140-f70c-4f5c-8399-7d5f8ec94ac9)
 > With a free membership
@@ -105,12 +107,14 @@ After the user clicks "Post" they will be taken to the Homepage and scrolling to
 The Friends page can only be used by those with at least a Basic Tier subscription.
 If a user only holds a free account, the page will appear as follows:
 
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/e868df36-9f95-45da-bac2-ce615422be24)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/2da61a4b-de36-4ba2-9b1a-01eee0174d60)
 
 
 Otherwise, the user can add any of the users in the left hand side box as a friend and once they have done this, their username will appear in the "Following" list on the right. 
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/3763f71d-5b77-4f38-b818-51009cc5ecd7)
+
+<br> 
 
 In order to see another other person's posts, that person must have also added the user as a friend:
 
@@ -119,11 +123,13 @@ In order to see another other person's posts, that person must have also added t
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/86cba76b-8de2-4495-a1ff-0bc774bbb064)
 
+<br>
 
 And if they scroll down, they will now see the new friend in their "Friends" list:
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/9a2b0a33-2106-4d9b-be00-83fb22c312e3)
 
+<br>
 
 From here, they can see their friend's posts and profile by clicking the "View" button:
 
