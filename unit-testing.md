@@ -13,8 +13,8 @@ with client.session_transaction() as session:
 ```
 
 The unit tests will run every time we run the app but if we want to check the results of running the test we need to use the command "pytest"
- 
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/119955029/725cb29c-67b9-4abc-9345-d8055a8d3346)
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/119955029/3f94ad8f-ded7-4b2b-ad67-e8c831eb9609)
 
 
 following a more agile approach, tests for every new feature were added as soon as these features were implemented. After the implementation of each feature, the developer would run the "pytest" command to ensure there are no bugs in any of the previously implemented features 
