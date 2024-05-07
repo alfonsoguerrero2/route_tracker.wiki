@@ -1,4 +1,4 @@
-Pytest was used to create unit tests during the development of the project.
+Pytest was used to create unit tests during the development of the project. 
 All the unit tests can be found in team-project-team-34\ProjectFolder\app\tests.
 
 Most of the unit tests used some variation of the following to simulate the use of a real user:
