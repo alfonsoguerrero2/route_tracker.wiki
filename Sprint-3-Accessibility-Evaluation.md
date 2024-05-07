@@ -37,7 +37,7 @@ Since the last sprint, extra pages have been added and some have had significant
 | Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
 | ------------- | ------------- | ------------ | ----------------------- | ---------------- |
 | Headers       | Empty header above the map  | Yes | Remove the header tag and replace with a paragraph tag | - |
-| Alternative Text  | Orphaned form label for the prompt text and no label on the "Post" button | Yes | Remove the extra "label" tag; the "Post" button however does not need a label as it is a submit button | - |
+| Alternative Text  | Orphaned form label for the prompt text and no label on the "Post" button | Yes | Add a 'for' description to the label; the "Post" button however does not need a label as it is a submit button | Yes, added 'for="commentBody" to label |
 | Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A| N/A |
 | Contrast | N/A | N/A| N/A | N/A |
@@ -48,12 +48,12 @@ Since the last sprint, extra pages have been added and some have had significant
 
 | Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
 | ------------- | ------------- | ------------ | ----------------------- | ---------------- |
-| Headers       | | Yes  | N/A | |
-| Alternative Text  | N/A  | N/A| N/A | |
-| Structure | Well-structured | No | N/A | |
-| Screen Reader Accessibility | N/A | N/A | N/A||
-| Contrast | N/A | N/A| N/A ||
-| ARIA  | N/A | N/A | N/A ||
+| Headers       | Skips from h1 to h5 | No, there are no headers after h5 so they are still in order and can be comprehended by a screen reader  | N/A | N/A |
+| Alternative Text  | N/A  | N/A| N/A | N/A |
+| Structure | Well-structured | No | N/A | N/A |
+| Screen Reader Accessibility | N/A | N/A | N/A| N/A |
+| Contrast | N/A | N/A| N/A | N/A |
+| ARIA  | N/A | N/A | N/A | N/A |
 
 
 ### My Posts
@@ -63,7 +63,7 @@ Since the last sprint, extra pages have been added and some have had significant
 | Headers       | Skipped from h1 to h5  | No - there are no other headers after h5 so screen readers will still be able to understand and communicate the content effectively | N/A | N/A |
 | Alternative Text  | N/A | N/A| N/A | N/A |
 | Structure | Well-structured | No | N/A | N/A |
-| Screen Reader Accessibility | N/A | N/A | N/A||
+| Screen Reader Accessibility | N/A | N/A | N/A| N/A |
 | Contrast | N/A | N/A| N/A | N/A |
 | ARIA  | N/A | N/A | N/A | N/A |
 
@@ -75,7 +75,7 @@ Since the last sprint, extra pages have been added and some have had significant
 | Headers       | Ordered  | No | N/A | N/A |
 | Alternative Text  | N/A  | N/A| N/A | N/A |
 | Structure | Well-structured | No | N/A | N/A |
-| Screen Reader Accessibility | N/A | N/A | N/A||
+| Screen Reader Accessibility | N/A | N/A | N/A| N/A |
 | Contrast | N/A | N/A| N/A | N/A |
 | ARIA  | N/A | N/A | N/A | N/A |
 
@@ -114,6 +114,10 @@ Since the last sprint, extra pages have been added and some have had significant
 | Screen Reader Accessibility | N/A | N/A | N/A | N/A |
 | Contrast | N/A | N/A| N/A | N/A|
 | ARIA  | N/A | N/A | N/A | N/A |
+
+
+## Moderator
+
 
 Any pages which were not covered again had the same outcome as the previous sprint evaluation or the issues have been resolved in the revision of action above.
 
