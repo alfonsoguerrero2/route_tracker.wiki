@@ -27,6 +27,7 @@
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/151550138/54e7a650-8ef1-4324-8ad2-79165071d616)
 
 ## 9. Friends
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/151550138/2ae8ab89-cd8b-4d3f-a72e-b36ce5b6660d)
 
 ## 10. Friends' Profiles
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/151550138/66d58ec8-f947-400b-a665-b0b4b17d41b7)
@@ -35,3 +36,7 @@
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/151550138/f0b432cb-72b5-4ebc-bef7-911ad84feeab)
 
 ## 12. Admin View
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/151550138/6299aaca-4ef0-4342-ad9a-987f423f5571)
+
+## 13. Moderator View
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/151550138/dfcfd61d-2c96-4d61-aa91-0f5c1a56c1ba)
