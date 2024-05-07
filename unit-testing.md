@@ -1,6 +1,6 @@
 Pytest was used to create unit tests during the development of the project.
 Most of the tests used some variation of the following to simulate the use of a real user:
-
+```python
 user = models.UserTable(username="test_user",  is_admin= True)
 db.session.add(user)
 db.session.commit()
@@ -8,7 +8,7 @@ with client.session_transaction() as session:
      session['user_id'] = user.id
      session["is_admin"] = True
      .... TEST THE FUNCIONALITY 
-
+```
 
 The unit tests will be run every time we run the app but if we want to check the results of running just the test we run the command "pytest" to see the results
  
