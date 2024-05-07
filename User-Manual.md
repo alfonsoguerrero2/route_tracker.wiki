@@ -82,9 +82,20 @@ In the top right corner, they will find a toggle which turns on a tutorial:
 
 This can be switched on to provide the user with tips on how to navigate around the page and use the available features. This is available on other pages and can be switched on or off at any time. 
 
+#### Sidebar
+
+The sidebar can be opened by clicking the squares at the top, but it can also be used by just clicking the icons.
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/25c7e27b-efd1-4c51-95bb-fd864e72a48e)
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/b78fff70-aa3f-4a5d-bd98-cc594569072e)
+
+
 ### Posted Routes
 
 The main section shows all posted routes and if they hold any of our paid memberships, they can also use the toggle to switch between their posts and those of their friends. 
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/bac7dd47-8c22-4df8-8fcc-a4f7f9d855d9)
 
 
 Additionally, paid members can add comments and like their friend's posts.
@@ -100,6 +111,15 @@ Additionally, paid members can add comments and like their friend's posts.
 
 ## Add a Post
 Here is where users can post a route to their profile. First, enter a name for the route in the input box provided and then select the button below to choose the file for your route. Note that the only file format that can be uploaded is GPX. 
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/b855b521-606d-4cd0-b9db-b4a30321ab4e)
+>  Choose a name for your post
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/cb418b37-35f2-4ba9-9288-c00c269922ba)
+>  Choose the GPX file
+
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/7c421d05-23ec-4030-b855-ffc988f8a857)
+>  After clicking 'Post' the user will be taken to their homepage and when they scroll to the bottom, they will see the most recent post
 
 After the user clicks "Post" they will be taken to the Homepage and scrolling to the bottom of the page will reveal the most recently published post.
 
