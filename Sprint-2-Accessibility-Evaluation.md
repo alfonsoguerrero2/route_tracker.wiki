@@ -5,6 +5,7 @@ We also looked at tags that we may be missing in the code and ways we could enha
 The tables below correspond to each web page, and they include if the issue will be fixed and how:
 
 >  Note: ARIA stands for Accessible Rich Internet Applications and refers to roles and attributes which make webpages accessible
+
 >  Where 'N/A' is found, there are no issues with this aspect
 
 ### Landing Page
