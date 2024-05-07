@@ -13,6 +13,7 @@
 - flask-admin
 - flask-email-verificator
 - gpxpy
+- pytest
 
 ## Install Instructions
 In your python-virtual-environment create a bin folder, navigate to that folder using cmd or powershell, 
