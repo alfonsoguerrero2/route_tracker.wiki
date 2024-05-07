@@ -35,7 +35,7 @@ Enter your username and password in the correct fields to log into your account.
 Additionally, the Sign Up and Info buttons can be found by scrolling down on the page:
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/b01dd704-7711-4ef5-82c6-3248c13e2122)
-
+>  The 'Info' button will take the user to the Landing Page
 
 ## Choosing a subscription
 Once a user has logged in and if they do not currently have a subscription, they will be redirected to this page.
