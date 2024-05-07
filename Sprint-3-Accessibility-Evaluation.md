@@ -28,7 +28,7 @@ Since the last sprint, extra pages have been added and some have had significant
 | Alternative Text  | All images have alternative text | No | N/A | N/A |
 | Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A| N/A |
-| Contrast | N/A | N/A| N/A | N/A |
+| Contrast | Passed | No | N/A | N/A |
 | ARIA  | N/A | N/A | N/A | N/A |
 
 
@@ -40,7 +40,7 @@ Since the last sprint, extra pages have been added and some have had significant
 | Alternative Text  | Orphaned form label for the prompt text and no label on the "Post" button | Yes | Add a 'for' description to the label; the "Post" button however does not need a label as it is a submit button | Yes, added 'for="commentBody" to label |
 | Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A| N/A |
-| Contrast | N/A | N/A| N/A | N/A |
+| Contrast | Passed | No | N/A | N/A |
 | ARIA  | N/A | N/A | N/A | N/A |
 
 
@@ -52,7 +52,7 @@ Since the last sprint, extra pages have been added and some have had significant
 | Alternative Text  | N/A  | N/A| N/A | N/A |
 | Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A| N/A |
-| Contrast | N/A | N/A| N/A | N/A |
+| Contrast | Passed | No | N/A | N/A |
 | ARIA  | N/A | N/A | N/A | N/A |
 
 
@@ -64,7 +64,7 @@ Since the last sprint, extra pages have been added and some have had significant
 | Alternative Text  | N/A | N/A| N/A | N/A |
 | Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A| N/A |
-| Contrast | N/A | N/A| N/A | N/A |
+| Contrast | Passed | No | N/A | N/A |
 | ARIA  | N/A | N/A | N/A | N/A |
 
 
@@ -76,7 +76,7 @@ Since the last sprint, extra pages have been added and some have had significant
 | Alternative Text  | N/A  | N/A| N/A | N/A |
 | Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A| N/A |
-| Contrast | N/A | N/A| N/A | N/A |
+| Contrast | Passed | No | N/A | N/A |
 | ARIA  | N/A | N/A | N/A | N/A |
 
 
@@ -90,7 +90,7 @@ Since the last sprint, extra pages have been added and some have had significant
 | Alternative Text  | Need to add a label to the sidebar toggle | Yes | Add label "Open Sidebar" | Yes |
 | Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A| N/A |
-| Contrast | N/A | N/A| N/A | N/A |
+| Contrast | Passed | No | N/A | N/A |
 | ARIA  | N/A | N/A | N/A | N/A |
 
 ### View Users
@@ -101,8 +101,8 @@ Since the last sprint, extra pages have been added and some have had significant
 | Alternative Text  | The search bar and filter selection menu need to have a label  | Yes | Add aria-labels of "searchInput" and "filterSearch" | Yes |
 | Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A | N/A |
-| Contrast | N/A | N/A| N/A | N/A |
-| ARIA  | N/A | N/A | N/A | N/A |
+| Contrast | Passed | No | N/A | N/A |
+| ARIA  | Need labels for search and filter | Yes | Add aria-labels | Yes |
 
 ### View Posts
 
@@ -112,11 +112,23 @@ Since the last sprint, extra pages have been added and some have had significant
 | Alternative Text  | The search bar and filter selection menu need to have a label  | Yes | Add aria-labels of "searchInput" and "filterSearch" | Yes |
 | Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A | N/A |
-| Contrast | N/A | N/A| N/A | N/A|
-| ARIA  | N/A | N/A | N/A | N/A |
+| Contrast | Passed | No | N/A | N/A|
+| ARIA  | Need labels for search and filter | Yes | Add aria-labels | Yes |
 
 
 ## Moderator
+
+### Moderator view
+
+| Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
+| ------------- | ------------- | ------------ | ----------------------- | ---------------- |
+| Headers       | In order | No  | N/A | N/A |
+| Alternative Text  | The search bar and filter selection menu need to have a label  | Yes | Add aria-labels of "search" and "filter" | Yes |
+| Structure | Well-structured | No | N/A | N/A |
+| Screen Reader Accessibility | N/A | N/A | N/A | N/A |
+| Contrast | Passed | No | N/A | N/A |
+| ARIA  | Need labels for search and filter | Yes | Add aria-labels | Yes |
+
 
 
 Any pages which were not covered again had the same outcome as the previous sprint evaluation or the issues have been resolved in the revision of action above.
