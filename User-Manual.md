@@ -30,8 +30,8 @@ Enter your username and password in the correct fields to log into your account.
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/a9674d51-dd18-4509-8ded-a5cce531b36c)
 
-
-Additionally, the Sign Up and Info buttons can be found by scrolling down:
+<br>
+Additionally, the Sign Up and Info buttons can be found by scrolling down on the page:
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/b01dd704-7711-4ef5-82c6-3248c13e2122)
 
@@ -41,8 +41,8 @@ Once a user has logged in and if they do not currently have a subscription, they
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/48077b73-3e24-4a78-813e-a227c985742b)
 
-
-Here, they can to purchase one by clicking "Buy Now" on the tier of their choice. 
+<br>
+Here, they can purchase one and become a member by clicking "Buy Now" on the tier of their choice. 
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/e49cbb07-4cdf-46f7-a5b7-c3c808d210f4)
 
