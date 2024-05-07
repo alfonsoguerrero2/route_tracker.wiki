@@ -1,10 +1,11 @@
 To ensure our website is accessible to a wide range of people, we carried out an assessment using the WAVE tool which alerted us to any inaccessible features on our web pages. This tool looks at 6 main categories which are essential to ensure that websites are meeting the requirements for accessibility.
 
-We also looked at additional elements that we may be missing in the code or ways we could enhance the usability for people who have additional needs, such as use of a screen reader.
+We also looked at tags that we may be missing in the code and ways we could enhance the usability for people who have additional needs, such as use of a screen reader.
 
 The tables below correspond to each web page, and they include if the issue will be fixed and how:
 
-*ARIA stands for Accessible Rich Internet Applications and refers to roles and attributes which make webpages accessible
+>  Note: ARIA stands for Accessible Rich Internet Applications and refers to roles and attributes which make webpages accessible
+>  Where 'N/A' is found, there are no issues with this aspect
 
 ### Landing Page
 
