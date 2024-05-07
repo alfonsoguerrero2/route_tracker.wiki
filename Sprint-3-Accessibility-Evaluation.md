@@ -131,5 +131,5 @@ Since the last sprint, extra pages have been added and some have had significant
 
 
 
-Any pages which were not covered again had the same outcome as the previous sprint evaluation or the issues have been resolved in the revision of action above.
+Any pages which were not covered again had the same outcome as the previous sprint evaluation or the issues have been resolved in the revision of actions above.
 
