@@ -36,7 +36,7 @@ Since the last sprint, extra pages have been added and some have had significant
 
 | Attribute     | Comment       | Fix needed?  | How it will be resolved | Was it resolved? |
 | ------------- | ------------- | ------------ | ----------------------- | ---------------- |
-| Headers       | Empty header above the map  | Yes | Remove the header tag and replace with a paragraph tag | - |
+| Headers       | Empty header above the map  | Yes | Remove the header tag and replace with a paragraph tag | Yes |
 | Alternative Text  | Orphaned form label for the prompt text and no label on the "Post" button | Yes | Add a 'for' description to the label; the "Post" button however does not need a label as it is a submit button | Yes, added 'for="commentBody" to label |
 | Structure | Well-structured | No | N/A | N/A |
 | Screen Reader Accessibility | N/A | N/A | N/A| N/A |
