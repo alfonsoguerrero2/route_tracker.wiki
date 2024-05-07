@@ -10,7 +10,9 @@ Welcome to the team-project-team-34 wiki! Please use the sidebar or the links be
 
 * [Install Requirements](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/Project-Install-Requirements)
 
-* [User Manual](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/User-Manual)
+* [User Manual](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/User-Manual)](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/Admin-and-Moderator-Manual)
+
+* [Admin Manual](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/User-Stories)
 
 * [Testing](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/wiki/Testing)
 
