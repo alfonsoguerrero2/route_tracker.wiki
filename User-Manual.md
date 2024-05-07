@@ -3,7 +3,7 @@ Welcome to the User Manual. This manual details how users can make the most of t
 ## Welcome and Landing Page
 On first visit to the website, users will land on our welcome page. Here is where they find information on the subscriptions available. Hovering over each box under "Our Plans" will reveal more detail on the features in each tier. 
 
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/672a9e56-b69f-487c-86b2-23c91096c8a8)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/7a18dedf-d7b4-49da-ab90-503a64beeb93)
 
 
 Without a paid subscription, users are still able to view all routes which have been uploaded to the website on their homepage.
