@@ -18,3 +18,4 @@ The unit tests will run every time we run the app but if we want to check the re
 
 
 following a more agile approach, tests for every new feature were added as soon as these features were implemented. After the implementation of each feature, the developer would run the "pytest" command to ensure there are no bugs in any of the previously implemented features 
+
