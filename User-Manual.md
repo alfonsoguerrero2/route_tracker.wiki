@@ -70,7 +70,7 @@ If they choose not to purchase a subscription, they can get to their Homepage by
 ## Homepage
 This is the page where users can see all the routes uploaded (and additionally those of their friends if they have *any* paid subscription)
 
-### Walkthrough/Tutorial
+### Tutorial
 
 In the top right corner, they will find a toggle which turns on a tutorial:
 
@@ -84,11 +84,11 @@ This can be switched on to provide the user with tips on how to navigate around 
 
 #### Sidebar
 
-The sidebar can be opened by clicking the squares at the top, but it can also be used by just clicking the icons.
+The sidebar can be opened by clicking the squares at the top, but it can also be used by just clicking the icons to navigate around the website.
 
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/25c7e27b-efd1-4c51-95bb-fd864e72a48e)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/d4aac00d-9bb4-423e-b760-3784f7433c88)
 
-![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/b78fff70-aa3f-4a5d-bd98-cc594569072e)
+![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/e8012b55-ab3c-415f-b69a-d2678637d954)
 
 
 ### Posted Routes
@@ -121,7 +121,6 @@ Here is where users can post a route to their profile. First, enter a name for t
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/7c421d05-23ec-4030-b855-ffc988f8a857)
 >  After clicking 'Post' the user will be taken to their homepage and when they scroll to the bottom, they will see the most recent post
 
-After the user clicks "Post" they will be taken to the Homepage and scrolling to the bottom of the page will reveal the most recently published post.
 
 ## Add Friends
 The Friends page can only be used by those with at least a Basic Tier subscription.
