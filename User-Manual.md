@@ -135,6 +135,8 @@ Here is where users can post a route to their profile. First, enter a name for t
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/7c421d05-23ec-4030-b855-ffc988f8a857)
 >  After clicking 'Post' the user will be taken to their homepage and when they scroll to the bottom, they will see the most recent post
 
+Our GPX data we were able to gain from [British Pilgrimage](https://www.britishpilgrimage.org) site,
+these route data are free to use from this public site, and it allows us to place routes all over Great Britain.
 
 ## Add Friends
 The Friends page can only be used by those with at least a Basic Tier subscription.
