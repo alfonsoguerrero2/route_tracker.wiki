@@ -38,3 +38,10 @@ Moderators are normal users but are made moderators by an admin. They have acces
 ### Edit User
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/123949786/724713c8-1ee0-4ba5-acaa-3cec08f373b4)
+
+### Stripe Dashboard
+
+Payment for subscriptions are handled by an API called stripe, and the dashboard can be accessed through the Admin page. The login is 
+`bogdanmichon14@gmail.com` 
+with password
+`SoftwareProject`
