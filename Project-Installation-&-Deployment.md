@@ -26,6 +26,5 @@ We have also deployed our application using [fly.io](https://fly.io), due to the
 
 If you want to deploy your own version of this web-app using [fly.io](https://fly.io), you need register on the site and follow their deployment instructions.
 
-## To access our deployed site please go to xxxxxx on a mobile device or a web-browser.
-
+## To access our deployed site please go to [https://route-tracker.fly.dev](https://route-tracker.fly.dev) on a mobile device or a web-browser.
 
