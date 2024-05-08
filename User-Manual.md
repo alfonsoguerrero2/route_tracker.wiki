@@ -55,6 +55,20 @@ This will take them to the Stripe Payment screen where they must enter their car
 
 ![image](https://github.com/uol-feps-soc-comp2913-2324s2-classroom/team-project-team-34/assets/122104374/679ca283-6e75-45af-b679-0ad6d00d670a)
 
+Since we are using Stripe in Dev mode, we have to use one of the 'fake' cards, the fake card long number is just repeated 42 all the way, the CVC is any 3 random numbers, the date has to be any date after todays date, any valid post code is correct, email has to contain an  symbol such as test@mail.com, name on card can be any string.
+ 
+ Recommended Details:
+
+ Test@gmail.com
+
+ 4242 4242 4242 4242
+
+ 01/30           666 
+ 
+ UserTest
+
+ LS2 9JT
+
 
 After their payment is confirmed, they will be directed to their Profile page where they can see their changed Subscription Type. The features available on their subscription tier will be unlocked and accessible using the sidebar.
 
