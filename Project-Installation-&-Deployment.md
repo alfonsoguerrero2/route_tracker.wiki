@@ -6,7 +6,7 @@ To install our project we provide several different options such as:
 
 ## Dockerfile Image
 Docker file image is the fastest way to get the project working as it builds and runs the application in its own environment with just one command,
-To correctly run a docker Image you first need to have [Docker](https://www.docker.com) installed on your system
+To correctly run a docker Image you first need to have [Docker](https://www.docker.com) installed on your system, and alongside make sure you also have the most up-to-date stripe-cli image also downloaded on docker.
 
 When Docker is correctly installed, you can then open the terminal at the directory root folder (team-project-team-34), and execute the following command in the terminal
 `docker-compose up --build`
